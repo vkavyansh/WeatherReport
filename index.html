@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather Report</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="shell">
+        <header>
+            <div class="logo">WEATHER REPORT</div>
+            <div class="tagline">ATMOSPHERIC INTELLIGENCE</div>
+        </header>
+
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="ENTER CITY...">
+            <button onclick="getWeather()">SEARCH</button>
+        </div>
+
+        <div id="weatherDisplay" class="content" style="display: none;">
+            <div class="city-name" id="cityName">CITY</div>
+            
+            <div class="main-row">
+                <div class="temp-big">
+                    <span id="temperature">0</span><span class="unit">°C</span>
+                </div>
+
+                <div class="stats">
+                    <div class="stat">
+                        <label>HUMIDITY</label>
+                        <div id="humidity">0%</div>
+                    </div>
+                    <div class="stat">
+                        <label>WIND</label>
+                        <div id="wind">0 km/h</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="desc" id="description">CLEAR SKIES</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

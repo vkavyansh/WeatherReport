@@ -1,0 +1,98 @@
+body {
+    background-color: #0c0b09; /* Deep black */
+    color: #f2ede4;           /* Off-white paper color */
+    font-family: sans-serif;
+    margin: 0;
+    padding: 40px;
+}
+
+.shell {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+header {
+    border-bottom: 1px solid rgba(242,237,228,0.1);
+    padding-bottom: 20px;
+    margin-bottom: 40px;
+}
+
+.logo {
+    color: #d4952a; 
+    font-size: 4rem;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.tagline {
+    font-size: 0.7rem;
+    opacity: 0.4;
+    letter-spacing: 2px;
+}
+
+.search-box {
+    display: flex;
+    margin-bottom: 50px;
+}
+
+input {
+    flex: 1;
+    background: transparent;
+    border: 1px solid rgba(242,237,228,0.2);
+    padding: 15px;
+    color: white;
+    outline: none;
+}
+
+button {
+    background: #d4952a;
+    border: none;
+    padding: 0 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.city-name {
+    font-size: 5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.main-row {
+    display: flex;
+    gap: 50px;
+    align-items: flex-end;
+}
+
+.temp-big {
+    font-size: 10rem;
+    line-height: 0.8;
+    font-weight: bold;
+}
+
+.unit {
+    font-size: 2rem;
+    color: #d4952a;
+}
+
+.stats {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-left: 1px solid #d4952a;
+    padding-left: 20px;
+}
+
+label {
+    font-size: 0.6rem;
+    opacity: 0.5;
+    display: block;
+}
+
+.desc {
+    margin-top: 30px;
+    font-size: 1.5rem;
+    font-style: italic;
+    opacity: 0.6;
+}
